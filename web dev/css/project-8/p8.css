@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; background: #f2f2f2; text-align: center; }
+.container { display: flex; flex-direction: row; justify-content: center; align-items: center; flex-wrap: wrap; gap: 20px; }
+.card { width: 200px; padding: 20px; background: white; border: 1px solid gray; border-radius: 10px; box-shadow: 0 2px 8px #bbb; }
+.card h2 { color: navy; }
