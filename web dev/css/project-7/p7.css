@@ -1,0 +1,7 @@
+body { margin: 0; font-family: Arial, sans-serif; }
+header { display: block; background: navy; color: white; padding: 20px; text-align: center; }
+nav { background: #333; overflow: auto; }
+nav a { display: inline-block; float: left; padding: 15px; color: white; text-decoration: none; }
+nav a:hover { background: blue; }
+.box { float: left; width: 100px; padding: 20px; margin: 10px; background: lightblue; }
+footer { clear: both; padding: 20px; background: #eee; }
